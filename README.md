@@ -144,3 +144,17 @@ python3 ~/edge/cam_person_detect.py --rknn models/yolov8n_fp.rknn \
 
 `rknn-toolkit2`（Rockchip）、`ultralytics`、`torchvision`、
 `transformers` / `MiniMind`。本仓库只包含实验脚本与实测记录。
+
+---
+
+## 相关
+
+- 同一作者的总笔记库（22 条主线）→ [`Michael522020/ai-study-notes`](https://github.com/Michael522020/ai-study-notes)
+  - [`04-边缘部署与端侧AI`](https://github.com/Michael522020/ai-study-notes/tree/main/04-边缘部署与端侧AI)：
+    导出部署链路、**视觉 token 的数量级代价**、量化陷阱与端侧可行性
+  - [`01-YOLO`](https://github.com/Michael522020/ai-study-notes/tree/main/01-YOLO)：
+    导出部署与推理加速（含 RKNN 一节）与复现避坑清单
+
+---
+
+MIT © 2026 Michael522020
